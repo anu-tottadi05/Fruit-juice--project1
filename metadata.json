@@ -1,0 +1,6 @@
+{
+  "name": "Fruit Juice",
+  "description": "A premium modern, responsive business's website showcasing 100% fresh ingredients, custom event catering, pricing tiers, bulk corporate packages, interactive product filtering, and contact solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
